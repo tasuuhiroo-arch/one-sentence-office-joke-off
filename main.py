@@ -1,3 +1,8 @@
+"""Entry for the make.fun bounty "The One-Sentence Office Joke-Off".
+
+Writes the single-sentence office joke to entry.txt.
+"""
+
 import os
 
 ENTRY_TEXT = "I marked my boss's email as unread so future me could experience the same disappointment with completely fresh eyes."
