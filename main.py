@@ -5,6 +5,7 @@ Writes the single-sentence office joke to entry.txt.
 
 import os
 
+# One sentence, paced to land on the last three words.
 ENTRY_TEXT = "I marked my boss's email as unread so future me could experience the same disappointment with completely fresh eyes."
 
 
